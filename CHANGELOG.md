@@ -1,5 +1,11 @@
 # @germ-network/autonomous-comm-protocol
 
+## 1.15.0
+
+### Minor Changes
+
+- [#65](https://github.com/germ-network/autonomous-comm-protocol/pull/65) [`a3bcb92`](https://github.com/germ-network/autonomous-comm-protocol/commit/a3bcb9257db1e148cf49459309024d9932f1e730) Thanks [@germ-mark-llm](https://github.com/germ-mark-llm)! - Raise the minimum platforms to iOS 18 / macOS 15, the floor AtprotoTypes 0.13.0 and GermConvenience 0.16.0 require. With the old iOS 17 / macOS 13 floor, a fresh resolve onto those releases failed to build.
+
 ## 1.14.0
 
 ### Minor Changes
